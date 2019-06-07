@@ -9,8 +9,3 @@ Welcome to the ico1 wiki!
 
 This is the [link](page3) that we must follow.
 
-* Test
-** Test
-
-=head1 Test
-=head2 Test
