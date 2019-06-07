@@ -7,4 +7,4 @@ Welcome to the ico1 wiki!
 > these
 > are the quotes
 
-This is the link [Arrow](www.arrow.com) that we must follow.
+This is the [link](page3) that we must follow.
