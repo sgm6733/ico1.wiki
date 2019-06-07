@@ -1,0 +1,1 @@
+This footer is common on all pages.
