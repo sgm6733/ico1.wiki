@@ -39,9 +39,9 @@ See user guide <LINK HERE> for further detail.
 # Reference documentation
 
 BOM
-Schematics
-Product brief (with the block diagram)
-User guide
+Schematics <NEED LINK HERE>
+Product brief <NEED LINK HERE> (with the block diagram) (SHOULD WE REPEAT THIS LINK HERE?)
+User guide <NEED LINK HERE> (SHOULD WE REPEAT THIS LINK HERE?)
  
 
 # Where to buy
