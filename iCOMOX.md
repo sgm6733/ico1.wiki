@@ -1,0 +1,32 @@
+# Introduction
+
+High-level with box images
+Overview of the solutions
+Block diagram
+Share links to the product brief
+ 
+
+# Quick start section
+
+Introduction to the eval kit (SRT-COMOX-SM-EVK) – NEED INFO ON EVAL KIT and USER GUIDE
+Prerequisites (what’s required to get started)
+Architecture
+Hardware
+Software
+Install the required hardware – NEED INFO and USER GUIDE
+Install the required software – NEED INFO and USER GUIDE
+Where to get the latest downloads without having to update the website (could be a link to the Shiratech site)
+Run the demonstration
+Build an example project
+ 
+
+# Reference documentation
+
+BOM
+Schematics
+Product brief (with the block diagram)
+User guide
+ 
+
+# Where to buy
+Please see [Arrow website](https://www.arrow.com/en/products/srt-comox-sm/shiratech) to purchase.
