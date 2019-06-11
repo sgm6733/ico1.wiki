@@ -25,17 +25,16 @@ See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff
 * Review Mounting Kit
 * Insure Battery is installed
 * Connect the iCOMOX to computer via USB
-See user guide <LINK HERE> for further detail.
+See user guide <NEED LINK HERE> for further detail.
 
 ## Software Setup
-* Install the environment: FTDI driver and Serial Mux, iCOMOX Monicor software (first time only)
+* Install the environment: Download and install FTDI driver, Serial Mux, and iCOMOX Monicor software (first time only)
 * Launch iCOMOX Monitor
-* Where to get the latest downloads without having to update the website (could be a link to the Shiratech site)
+* Check for firmware updates and install as needed
+* IS THERE A WORKING DEMO TO RUN FIRST AS VERIFICATION???
+* Modify source code, recompile, load, and test.
+* USER GUIDE SHOWS LINK TO FILES. DO WE WANT TO REPEAT THAT HERE?
 See user guide <LINK HERE> for further detail.
-
-Run the demonstration
-Build an example project
- 
 
 # Reference documentation
 
