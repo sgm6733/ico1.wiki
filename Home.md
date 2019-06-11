@@ -3,11 +3,10 @@
 # Introduction
 iCOMOX is an open development platform for Condition Based Monitoring (CBM) of industrial equipment, assets and structures. This dual-purpose platform can be used by OEMs for prototyping CBM applications or as a ready-to-deploy solution for System Integrators (SIs) and service providers
 
+### Product photo
 <img src="https://github.com/sgm6733/ico1/blob/master/images/3_no ADI.png" width="600" />
 
-High-level with box images
-Overview of the solutions
-## Block diagram
+### Block diagram
 
 <img src="https://github.com/sgm6733/ico1/blob/master/images/Siratech_ICOMOX_Block%20Diagram_May10.png" width="600" />
 
@@ -16,14 +15,24 @@ See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff
 
 # Quick start section
 
-Introduction to the eval kit (SRT-COMOX-SM-EVK) – NEED INFO ON EVAL KIT and USER GUIDE
-Prerequisites (what’s required to get started)
-Architecture
-Hardware
-Software
-Install the required hardware – NEED INFO and USER GUIDE
-Install the required software – NEED INFO and USER GUIDE
-Where to get the latest downloads without having to update the website (could be a link to the Shiratech site)
+## Introduction to the eval kit (SRT-COMOX-SM-EVK) – NEED INFO ON EVAL KIT and USER GUIDE
+
+## Prerequisites (what’s required to get started)
+
+## Architecture
+
+## Hardware Setup
+* Review Mounting Kit
+* Insure Battery is installed
+* Connect the iCOMOX to computer via USB
+See user guide <LINK HERE> for further detail.
+
+## Software Setup
+* Install the environment: FTDI driver and Serial Mux, iCOMOX Monicor software (first time only)
+* Launch iCOMOX Monitor
+* Where to get the latest downloads without having to update the website (could be a link to the Shiratech site)
+See user guide <LINK HERE> for further detail.
+
 Run the demonstration
 Build an example project
  
