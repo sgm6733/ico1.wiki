@@ -11,8 +11,11 @@ iCOMOX is an open development platform for Condition Based Monitoring (CBM) of i
 <img src="https://github.com/sgm6733/ico1/blob/master/images/Siratech_ICOMOX_Block%20Diagram_May10.png" width="600" />
 
 See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf) for a summary of product features and benefits.
- 
-[iCOMOX Eval Kit](https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit)
+
+
+# iCOMOX Eval Kit 
+View further details of the iCOMOX Eval Kit [here](https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit)
+
 # Quick start section
 
 ## Introduction to the eval kit (SRT-COMOX-SM-EVK) – NEED INFO ON EVAL KIT and USER GUIDE
