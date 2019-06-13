@@ -1,16 +1,25 @@
 
 # Introduction
 iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (time and frequency domains). The kit is composed of four elements:
-1. The iCOMOX sensors pack which is mounted on the monitored equipment
-2. An iCOMOX dongle which is connected to one of the USB ports of a PC to wirelessly communicate with the iCOMOX sensors pack
-3. A USB cable connecting the sensor pack and one of the USB ports of a PC for wired communication and to power the sensors pack (which can alternately be powered by internal batteries)
-4. The iCOMOX Monitor PC SW which provides a Graphical User Interface (GUI) to communicate with the sensors pack. 
+1. One iCOMOX Product
+2. One iCOMOX Wireless USB Dongle
+3. One USB cable
+4. iCOMOX Monitor PC Software
 
-## Prerequisites (what’s required to get started)
+# Prerequisites
 * PC Running Windows
-* PC with at least one available USB port
+* PC with at least two available USB ports
+* 
 
-## Architecture
+# Architecture
+* The iCOMOX Product contains the sensors and is mounted on the monitored equipment
+* There are two ways to connect the iCOMOX Product to a PC:
+1. The iCOMOX Product may be wireless connected to the PC by connecting the wireless USB dongle to the PC. The iCOMOX Product must be battery powered in this configuration
+2. The iCOMOX Product may connected to the PC by a USB cable which provides both the communications and the power for teh iCOMOX Product.
+* The iCOMOX Monitor PC SW provides a Graphical User Interface (GUI) to communicate with the sensors pack. 
+
+## Block Diagram
+![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram.jpg)
 
 # Quick start section
 
