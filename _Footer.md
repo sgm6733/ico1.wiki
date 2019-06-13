@@ -1,1 +1,2 @@
-This footer is common on all pages.
+### Where to buy
+Please see [Arrow website](https://www.arrow.com/en/products/srt-comox-sm/shiratech) to purchase.
