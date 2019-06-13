@@ -11,8 +11,8 @@ The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonst
 # Architecture
 * The iCOMOX Product contains the sensors and is mounted on the monitored equipment
 * There are two ways to connect the iCOMOX Product to a PC:
-1. The iCOMOX Product may be wireless connected to the PC by connecting the wireless USB dongle to the PC. The iCOMOX Product must be battery powered in this configuration
-2. The iCOMOX Product may connected to the PC by a USB cable which provides both the communications and the power for teh iCOMOX Product.
+** The iCOMOX Product may be wireless connected to the PC by connecting the wireless USB dongle to the PC. The iCOMOX Product must be battery powered in this configuration
+** The iCOMOX Product may connected to the PC by a USB cable which provides both the communications and the power for the iCOMOX Product.
 * The iCOMOX Monitor PC SW provides a Graphical User Interface (GUI) to communicate with the sensors pack. 
 
 ## Block Diagram
