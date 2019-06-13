@@ -19,24 +19,21 @@ The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonst
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram.jpg)
 
 # Quick Start Setup
-
+The following general steps explain setup for the kit but you should refer to the user guide <LINK COMING SOON> for further detail.
 ## Hardware Setup
 * Review Mounting Kit
 * Insure Battery is installed
 * Connect the iCOMOX to computer via USB
-See user guide <NEED LINK HERE> for further detail.
 
 ## Software Setup
 * Install the environment: Download and install FTDI driver, Serial Mux, and iCOMOX Monicor software (first time only)
 * Launch iCOMOX Monitor
 * Check for firmware updates and install as needed
-* IS THERE A WORKING DEMO TO RUN FIRST AS VERIFICATION???
+* <Description of working demo COMING SOON>
 * Modify source code, recompile, load, and test.
-* USER GUIDE SHOWS LINK TO FILES. DO WE WANT TO REPEAT THAT HERE?
-See user guide <LINK HERE> for further detail.
 
 # Reference documentation
-* BOM
-* Schematics <NEED LINK HERE>
-* Product brief <NEED LINK HERE> (with the block diagram) (SHOULD WE REPEAT THIS LINK HERE?)
-* User guide <NEED LINK HERE> (SHOULD WE REPEAT THIS LINK HERE?)
+* BOM <LINK COMING SOON>
+* Schematics <LINK COMING SOON>
+* [iCOMOX Product Brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf)
+* User guide <LINK COMING SOON>
