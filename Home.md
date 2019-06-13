@@ -15,6 +15,3 @@ See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff
 
 # iCOMOX Eval Kit 
 View further details of the iCOMOX Eval Kit [here](https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit)
-
-# Where to buy
-Please see [Arrow website](https://www.arrow.com/en/products/srt-comox-sm/shiratech) to purchase.
