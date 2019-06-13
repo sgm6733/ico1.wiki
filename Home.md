@@ -9,9 +9,7 @@ iCOMOX is an open development platform for Condition Based Monitoring (CBM) of i
 ### Block diagram
 
 <img src="https://github.com/sgm6733/ico1/blob/master/images/Siratech_ICOMOX_Block%20Diagram_May10.png" width="600" />
-
-
-
+<b>
 See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf) for a summary of product features and benefits.
 
 
