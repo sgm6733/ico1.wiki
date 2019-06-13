@@ -1,14 +1,12 @@
-
 # Introduction
 The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of four elements:
-1. One iCOMOX Product
-2. One iCOMOX Wireless USB Dongle
-3. One USB cable
-4. iCOMOX Monitor PC Software
+* One iCOMOX Product
+* One iCOMOX Wireless USB Dongle
+* One USB cable
+* iCOMOX Monitor PC Software
 
 # Prerequisites
-* PC Running Windows
-* PC with at least two available USB ports
+* PC with at least two available USB ports, running Windows
 
 # Architecture
 * The iCOMOX Product contains the sensors and is mounted on the monitored equipment
@@ -20,7 +18,7 @@ The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonst
 ## Block Diagram
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram.jpg)
 
-# Quick start section
+# Quick Start Setup
 
 ## Hardware Setup
 * Review Mounting Kit
@@ -43,6 +41,3 @@ BOM
 * Schematics <NEED LINK HERE>
 * Product brief <NEED LINK HERE> (with the block diagram) (SHOULD WE REPEAT THIS LINK HERE?)
 * User guide <NEED LINK HERE> (SHOULD WE REPEAT THIS LINK HERE?)
-
-# Where to buy
-Please see [Arrow website](https://www.arrow.com/en/products/srt-comox-sm/shiratech) to purchase.
