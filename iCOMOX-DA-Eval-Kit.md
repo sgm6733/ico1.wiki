@@ -33,7 +33,6 @@ The following general steps explain setup for the kit but you should refer to th
 * Modify source code, recompile, load, and test.
 
 # Reference documentation
-* BOM (LINK COMING SOON)
-* Schematics (LINK COMING SOON)
+* [BOM](https://github.com/sgm6733/ico1/blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
+* [Schematics](https://github.com/sgm6733/ico1/blob/master/board_design/Schematics-iCOMOX-Smart-Mash-REV2-13-05-2019-02.pdf)
 * [iCOMOX Product Brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf)
-* User guide (LINK COMING SOON)
