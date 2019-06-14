@@ -1,9 +1,9 @@
 # Introduction
 The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of four elements:
-* One iCOMOX Product
+* One iCOMOX
 * One iCOMOX Wireless USB Dongle
 * One USB cable
-* iCOMOX Monitor PC Software
+* PC Software: iCOMOX Monitor
 
 # Prerequisites
 * PC with at least two available USB ports, running Windows
