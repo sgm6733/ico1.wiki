@@ -1,8 +1,8 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [iCOMOX][home]
+* [iCOMOX DA Eval Kit][eval]
+  * [Quick Start][quick]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/sgm6733/ico1/wiki
+[eval]: https://github.com/sgm6733/ico1/wiki/iCOMOX-DA-Eval-Kit
+[quick]: https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide
