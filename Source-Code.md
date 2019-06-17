@@ -29,12 +29,15 @@ Figure 8 Functional block diagram of iCOMOX .
 3.	The description of the files and the functionalities are listed in Table 1.
 4.	After compilation, the hex files (either debug or release) can be uploaded to the ADuCM4050 either using the JTAG or using the flash programmer (section‎3).
 
+| File name1 | Task 1| Description1 |
+| :---  |  :---  | :--- |
+| Main.c  | hi | Initialization and control<br>line2 | 
 
 Table 1 Elements of the code of the FW.
 
 | File name | Task | Description |
 | :---         |     :---      | :--- |
-| Main.c   |  | Initialization and control    | The main is responsible to the following tasks: <br/>1.	Initialization of the drivers of the clocks, sensors and the communication elements (UART & SMIP)
+| Main.c  |  | Initialization and control    | The main is responsible to the following tasks: <br/>1.	Initialization of the drivers of the clocks, sensors and the communication elements (UART & SMIP)
 2.	State machine which responds to timer and to the instruction from the user, acquires data from the sensors and forwards the data to the communication. |
 | UART.c  
 UART.h | Interface to the UART communication with the PC | Bidirectional wired communication from the ADuCM4050 to the PC. |
