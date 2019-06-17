@@ -26,8 +26,6 @@ Table 1 Elements of the code of the FW.
 | :--- | :--- | :--- |
 | Main.c  |  Initialization and control | The main is responsible to the following tasks: <br>1. Initialization of the drivers of the clocks, sensors and the communication elements (UART & SMIP)<br>2. State machine which responds to timer and to the instruction from the user, acquires data from the sensors and forwards the data to the communication. |
 | UART.c<br>UART.h | Interface to the UART communication with the PC | Bidirectional wired communication from the ADuCM4050 to the PC. |
-
-
 | SMIP.c<br>SMIP.h | Interface to the SmartMesh IP communication with the PC | Bidirectional wireless communication from the ADuCM4050 to the PC (Mesh mode). |
 |ADXL356B.c<br>ADXL356B.h | Interface to the analog output accelerometer | Contains the driver of four ADCs which samples the data from the three axes of the accelerometer, and the temperature of the ADXL365 IC. |
 |BMM150.c<br>BMM150.h | Interface to the magnetometer | Contains an I2C driver to configure the magnetometer and the extract the three axes of the magnetic flux. |
