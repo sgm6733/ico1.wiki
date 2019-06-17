@@ -1,7 +1,3 @@
-
-A reference to the [image](#image).
-
-
 This procedure should be used when there is a new release of the FW of the iCOMOX sensors pack, e.g., from Shiratech or by amending the source code and compiling the result by the user. 
 1. Go to https://www.shiratech-solutions.com/products/iCOMOX/ and download the following elements:
     1. iCOMOX_FW_Rev_XXXX.zip – contains a hex file of the FW of the iCOMOX sensors pack
@@ -19,7 +15,3 @@ This procedure should be used when there is a new release of the FW of the iCOMO
     8. If the autobaud fails when trying to send the second stage kernel, retry steps b-g.
     9. Once the operation completes, press RESET again, without holding the BOOT button.
     10. The new FW should now be running. 
-
-# testing
-[image]: https://github.com/sgm6733/ico1/blob/master/images/Arrow_Shiratech_ADI_logos.jpg "Image Title" 
-![Alt text][image]
