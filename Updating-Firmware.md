@@ -21,7 +21,7 @@ This procedure should be used when there is a new release of the FW of the iCOMO
 # testing
 
 
-[image]: image.png "Image Title" 
+[image]: https://github.com/sgm6733/ico1/blob/master/images/Arrow_Shiratech_ADI_logos.jpg "Image Title" 
 ![Alt text][image]
     9. Once the operation completes, press RESET again, without holding the BOOT button.
     10. The new FW should now be running. 
