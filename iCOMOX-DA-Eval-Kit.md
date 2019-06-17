@@ -21,7 +21,7 @@ The iCOMOX DA (Data Acquisition) Eval Kit (part number SRT-COMOX-SM-EVK) demonst
 # Next Steps
 * [Quick Start Guide](https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide)
 * [Updating firmware](https://github.com/sgm6733/ico1/wiki/Updating-Firmware)
-* [Embedded source code details](https://github.com/sgm6733/ico1/wiki/Source-Code)
+* [Embedded source code details](https://github.com/sgm6733/ico1/wiki/Source-Files-of-the-iCOMOX-Firmware)
 * [Monitor source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Monitor-Source-Code)
 * [Mechanical structure and mounting](https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting)
 * [Battery replacement](https://github.com/sgm6733/ico1/wiki/Battery-replacement)
