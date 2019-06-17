@@ -1,4 +1,3 @@
-4	The source files of the iCOMOX FW
 The source files of the FW of the iCOMOX sensors pack is a CrossCore Embedded Studio (CCES) 2.8.3 project, written using ADI drivers, with no operation system (bare metal). The source files can be downloaded in a zip archive file named iCOMOX_FW_source_Rev_XXXX.zip (where XXX is the revision number) from https://www.shiratech-solutions.com/products/iCOMOX /.
 4.1	The block diagram of the iCOMOX sensors pack 
 The functionality of the iCOMOX described in Figure 8 is divided into three sections:
