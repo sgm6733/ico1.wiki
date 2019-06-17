@@ -34,8 +34,7 @@ Table 1 Elements of the code of the FW.
 
 | File name | Task | Description |
 | :---         |     :---      | :--- |
-| Main.c   |  | Initialization and control    | The main is responsible to the following tasks:
-1.	Initialization of the drivers of the clocks, sensors and the communication elements (UART & SMIP)
+| Main.c   |  | Initialization and control    | The main is responsible to the following tasks: <br/>1.	Initialization of the drivers of the clocks, sensors and the communication elements (UART & SMIP)
 2.	State machine which responds to timer and to the instruction from the user, acquires data from the sensors and forwards the data to the communication. |
 | UART.c  
 UART.h | Interface to the UART communication with the PC | Bidirectional wired communication from the ADuCM4050 to the PC. |
