@@ -2,9 +2,6 @@ This procedure should be used when there is a new release of the FW of the iCOMO
 1. Go to https://www.shiratech-solutions.com/products/iCOMOX / and download the following elements:
     1. iCOMOX_FW_Rev_XXXX.zip – contains a hex file of the FW of the iCOMOX sensors pack
     2. iCOMOX_Flash_programmer.zip	 - a standalone application for programming, the on-board flash of the ADuCM4050 (iCOMOX controller).
-        1. test1
-            1. test2
-                1. test3
 2. Unzip the iCOMOX_FW_Rev_XXXX.zip to a specific location in your PC. 
 3. Unzip and install the iCOMOX_Flash_programmer. 
 4. Updating the FW
