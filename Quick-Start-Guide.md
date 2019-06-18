@@ -1,8 +1,8 @@
 # Connecting the iCOMOX
 1. Open the iCOMOX Eval Kit. 
 2. Connect the iCOMOX dongle into one of your PC USB ports. Note which USB port you are using. You should consider this for the iCOMOX monitor and for the Serial Mux installation (section ‎2.2.2).
-3. Connect the iCOMOX sensors pack to the PC via the USB cable supplied.
-4. Power on the iCOMOX sensors pack using the slide switch on the side panel of the iCOMOX sensors pack (Figure 2). Watch the green LED blinking indicating the iCOMOX runs an internal health check. When that green LED changes from blinking to solid, that means the iCOMOX sensors pack is ready. 
+3. Connect the iCOMOX to the PC via the USB cable supplied.
+4. Power on the iCOMOX using the slide switch on the side panel of the iCOMOX (**Figure TBD**). Watch the green LED blinking indicating the iCOMOX runs an internal health check. When that green LED changes from blinking to solid, that means the iCOMOX is ready. 
  
 Figure 2 The on/off slide switch of the iCOMOX.
 
@@ -34,13 +34,13 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
 
 # Launching the monitor
 1. Launch the iCOMOX Monitor through the icon on the desktop  .
-2. After a couple of seconds (up to 40 seconds at the first time), the monitor appears on the screen (**Figure TBD**). The USB indication is red, and the detected COM port shows the com number. If the detected COM port is empty turn the iCOMOX sensors pack off and then on.  
+2. After a couple of seconds (up to 40 seconds at the first time), the monitor appears on the screen (**Figure TBD**). The USB indication is red, and the detected COM port shows the com number. If the detected COM port is empty turn the iCOMOX off and then on.  
  
 (**Figure TBD**) The iCOMOX monitor after launching.  
-3. Press the Connect button at the top right corner of the monitor. After 1-2 seconds, the USB indication turns green and the PC starts communicating with the iCOMOX sensors pack (Figure 6).  
+3. Press the Connect button at the top right corner of the monitor. After 1-2 seconds, the USB indication turns green and the PC starts communicating with the iCOMOX (**Figure TBD**).  
 
 
-(**Figure TBD**) The iCOMOX Monitor communicating with the iCOMOX sensors pack.  
+(**Figure TBD**) The iCOMOX Monitor communicating with the iCOMOX.  
 4. TBD – SmartMesh communication indicator
 5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axes of the plots are the frequency in Hz in logarithmic scale, and the vertical axes of the plots are the amplitude in dB.
 6. The Axis selectors are used to select between the X-, Y- and Z-axis. 
