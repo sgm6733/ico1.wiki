@@ -4,7 +4,7 @@ The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition
 * One Wireless USB Dongle
 * One mounting kit
 * One USB cable
-* PC Software: iCOMOX Monitor
+* iCOMOX Monitor PC Software
 
 # Prerequisites
 * PC with at least two available USB ports, running Windows
