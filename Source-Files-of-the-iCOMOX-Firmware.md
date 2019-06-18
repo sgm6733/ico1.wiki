@@ -1,4 +1,4 @@
-The source files of the FW of the iCOMOX sensors pack is a CrossCore Embedded Studio (CCES) 2.8.3 project, written using ADI drivers, with no operation system (bare metal)..
+The iCOMOX Eval Kit firmware is a CrossCore Embedded Studio (CCES) 2.8.3 project, written using ADI drivers, with no operation system (bare metal).
 
 1. Download and unzip the iCOMOX_FW_source_Rev_XXXX.zip (where XXX is the revision number) from https://www.shiratech-solutions.com/products/iCOMOX /.
 2. Import the project in the CCES (FileImportGeneralExisting Project into Workspace)
