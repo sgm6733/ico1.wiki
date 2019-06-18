@@ -12,7 +12,7 @@
 [eval]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit
 [quick]: https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide
 [updating_firmware]: https://github.com/sgm6733/ico1/wiki/Updating-Firmware
-[firmware_code]: https://github.com/sgm6733/ico1/wiki/Source-Files-of-the-iCOMOX-Firmware
+[firmware_code]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Firmware-Source-Code
 [monitor_code]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Monitor-Source-Code
 [mechanical]: https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting
 [battery]: https://github.com/sgm6733/ico1/wiki/Battery-replacement
