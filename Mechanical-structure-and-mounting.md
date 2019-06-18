@@ -1,4 +1,4 @@
-The iCOMOX sensors pack is composed of the following parts:
+The iCOMOX is composed of the following parts:
 1. The indication LEDS
 2. Case
 3. Cover of the SD and the on/off slide switch
@@ -15,13 +15,6 @@ The mounting Kit provides a flexible mounting solution of the iCOMOX to the moni
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_mounting_kit.jpg)
 
-This table shows the BOM of the mounting kit.  
-
-| Item | Part Number | Quantity |
-| :---  | :--- | :--- |
-| test  | test | test |
-
-
-If the supplied adaptors do not fit your equipment, you may make an adaptor of your own as per the dimensions of the supplied adaptor in the following figure. The important requirement is to make two holes 73mm apart with a diameter to accommodate m4 screws. For more information/support, please contact support@shiratech-solutions.com.
+If the supplied adaptors do not fit your equipment, you may make an adaptor of your own as per the dimensions of the supplied adaptor in the following figure. The important requirement is to make two holes 73mm apart with a diameter to accommodate M4 screws. For more information/support, please contact support@shiratech-solutions.com.
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_mounting_adaptor.jpg)
