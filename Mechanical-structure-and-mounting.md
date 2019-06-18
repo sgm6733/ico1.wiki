@@ -15,7 +15,8 @@ The mounting Kit provides a flexible mounting solution of the iCOMOX to the moni
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_mounting_kit.jpg)
 
-This table shows the BOM of the mounting kit.
+This table shows the BOM of the mounting kit.  
+
 | Item | Part Number | Quantity |
 | :---  | :--- | :--- |
 | test  | test | test |
