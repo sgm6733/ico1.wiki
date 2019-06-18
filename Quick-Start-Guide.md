@@ -1,5 +1,5 @@
 # Connecting the iCOMOX
-1. Open the iCOMOX DA kit. 
+1. Open the iCOMOX Eval Kit. 
 2. Connect the iCOMOX dongle into one of your PC USB ports. Note which USB port you are using. You should consider this for the iCOMOX monitor and for the Serial Mux installation (section ‎2.2.2).
 3. Connect the iCOMOX sensors pack to the PC via the USB cable supplied.
 4. Power on the iCOMOX sensors pack using the slide switch on the side panel of the iCOMOX sensors pack (Figure 2). Watch the green LED blinking indicating the iCOMOX runs an internal health check. When that green LED changes from blinking to solid, that means the iCOMOX sensors pack is ready. 
