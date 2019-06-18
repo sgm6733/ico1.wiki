@@ -17,8 +17,8 @@ The mounting Kit provides a flexible mounting solution of the iCOMOX to the moni
 
 This table shows the BOM of the mounting kit.
 | Item | Part Number | Quantity |
-| :---  |  :---  | :--- | :--- |
-| Main.c  | hi | Initialization and control<br>line2 | test |
+| :---  | :--- | :--- |
+| test  | test | test |
 
 
 If the supplied adaptors do not fit your equipment, you may make an adaptor of your own as per the dimensions of the supplied adaptor in the following figure. The important requirement is to make two holes 73mm apart with a diameter to accommodate m4 screws. For more information/support, please contact support@shiratech-solutions.com.
