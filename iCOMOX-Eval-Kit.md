@@ -1,5 +1,5 @@
 # Introduction
-The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of four elements:
+The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of these elements:
 * One iCOMOX
 * One Wireless USB Dongle
 * One mounting kit
@@ -14,7 +14,7 @@ The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition
 * There are two ways to connect the iCOMOX Product to a PC:
   * The iCOMOX Product may be wireless connected to the PC by connecting the wireless USB dongle to the PC. The iCOMOX Product must be battery powered in this configuration
   * The iCOMOX Product may connected to the PC by a USB cable which provides both the communications and the power for the iCOMOX Product.
-* The iCOMOX Monitor PC SW provides a Graphical User Interface (GUI) to communicate with the sensors pack. 
+* The iCOMOX Monitor PC software provides a Graphical User Interface (GUI) for a PC to communicate with the iCOMOX. 
 
 ## Block Diagram
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram.jpg)
