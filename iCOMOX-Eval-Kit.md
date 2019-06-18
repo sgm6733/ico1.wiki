@@ -2,6 +2,7 @@
 The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of four elements:
 * One iCOMOX
 * One Wireless USB Dongle
+* One mounting kit
 * One USB cable
 * PC Software: iCOMOX Monitor
 
