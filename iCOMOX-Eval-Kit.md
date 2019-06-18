@@ -22,8 +22,8 @@ The iCOMOX Eval Kit (part number SRT-COMOX-SM-EVK) demonstrates data acquisition
 # Next Steps
 * [Quick Start Guide](https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide)
 * [Updating firmware](https://github.com/sgm6733/ico1/wiki/Updating-Firmware)
-* [Embedded source code details](https://github.com/sgm6733/ico1/wiki/Source-Files-of-the-iCOMOX-Firmware)
-* [Monitor source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Monitor-Source-Code)
+* [iCOMOX firmware source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Firmware-Source-Code)
+* [iCOMOX Monitor source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Monitor-Source-Code)
 * [Mechanical structure and mounting](https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting)
 * [Battery replacement](https://github.com/sgm6733/ico1/wiki/Battery-replacement)
 
