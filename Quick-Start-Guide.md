@@ -54,6 +54,6 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
 
 4. TBD – SmartMesh communication indicator
 5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axes of the plots are the frequency in Hz in logarithmic scale, and the vertical axes of the plots are the amplitude in dB.
-6. The Axis selectors are used to select between the X-, Y- and Z-axis. 
-7. The Temperature indicator indicates live temperature in oC.
-8. The Motor speed indicator indicates the live motor speed in RPM. 
+6. The axis selectors are used to select between the X-, Y- and Z-axis. 
+7. The temperature indicator indicates live temperature in <sup>o</sup>C.
+8. The motor speed indicator indicates the live motor speed in RPM. 
