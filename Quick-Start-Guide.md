@@ -15,7 +15,7 @@ D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct ac
 1. Go to https://www.ftdichip.com/Drivers/D2XX.htm
 2. Press the setup executable which is often found on the top-right side of the table (see **Figure TBD**). 
  
-   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300">
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200">
 
    **Figure:** Setup executable FTDI D2XX driver in https://www.ftdichip.com/Drivers/D2XX.htm 
 
@@ -27,7 +27,7 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 4. Follow the Installation Wizard to install the Serial Mux. A shortcut will be added to your desktop. The Serial Mux requires the VC++ 2010 runtime library. If the system does not have this library installed, the installer will request permission to install it. You must allow the installer to install the runtime library for the Serial Mux to function properly.
 5. When the Configuration screen appears (**Figure TBD**), enter the COM port that was assigned to the wireless USB dongle Serial API when you connected the wireless USB dongle.  
 
-   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300"> 
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200"> 
 
    **Figure**: Configuring the COM port of the SerialMux.  
 
@@ -42,13 +42,13 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
 1. Launch the iCOMOX Monitor through the icon on the desktop  .
 2. After a couple of seconds (up to 40 seconds at the first time), the monitor appears on the screen (**Figure TBD**). The USB indication is red, and the detected COM port shows the com number. If the detected COM port is empty turn the iCOMOX off and then on.  
  
-   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300"> 
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200"> 
 
    **Figure:** The iCOMOX monitor after launching.  
 
 3. Press the Connect button at the top right corner of the monitor. After 1-2 seconds, the USB indication turns green and the PC starts communicating with the iCOMOX (**Figure TBD**).  
 
-   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300"> 
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200"> 
 
    **Figure:** The iCOMOX Monitor communicating with the iCOMOX.  
 
