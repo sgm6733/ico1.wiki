@@ -36,17 +36,19 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
 ## iCOMOX Monitor
 1. Go to https://www.shiratech-solutions.com/products/iCOMOX / and download zip archive file named iCOMOX_Monitor_Rev_XXXX.zip (XXXX is the monitor version).
 2. Unzip the installer zip archive.
-3. Launch the iCOMOX monitor Installer (setup.exe).
+3. Launch the iCOMOX Monitor Installer (setup.exe).
 
 # Launching the monitor
 1. Launch the iCOMOX Monitor through the icon on the desktop  .
 2. After a couple of seconds (up to 40 seconds at the first time), the monitor appears on the screen (**Figure TBD**). The USB indication is red, and the detected COM port shows the com number. If the detected COM port is empty turn the iCOMOX off and then on.  
  
+   
 (**Figure TBD**) The iCOMOX monitor after launching.  
 3. Press the Connect button at the top right corner of the monitor. After 1-2 seconds, the USB indication turns green and the PC starts communicating with the iCOMOX (**Figure TBD**).  
 
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300"> 
 
-(**Figure TBD**) The iCOMOX Monitor communicating with the iCOMOX.  
+   (**Figure TBD**) The iCOMOX Monitor communicating with the iCOMOX.  
 4. TBD – SmartMesh communication indicator
 5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axes of the plots are the frequency in Hz in logarithmic scale, and the vertical axes of the plots are the amplitude in dB.
 6. The Axis selectors are used to select between the X-, Y- and Z-axis. 
