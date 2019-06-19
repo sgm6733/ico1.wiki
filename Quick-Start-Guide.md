@@ -13,7 +13,7 @@
 ## FTDI D2XX driver
 D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct access to the USB device through a DLL.  To install the driver from FTDI website:  
 1. Go to https://www.ftdichip.com/Drivers/D2XX.htm
-2. Press the setup executable which is often found on the top-right side of the table (see Figure below). 
+2. Press the setup executable which is often found on the top-right side of the table (see **Figure TBD**). 
  
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300">
 
@@ -25,7 +25,7 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 2. Unzip the installer zip archive.
 3. Launch the Serial Mux Installer (setup.exe).
 4. Follow the Installation Wizard to install the Serial Mux. A shortcut will be added to your desktop. The Serial Mux requires the VC++ 2010 runtime library. If the system does not have this library installed, the installer will request permission to install it. You must allow the installer to install the runtime library for the Serial Mux to function properly.
-5. When the Configuration screen appears (Figure below), enter the COM port that was assigned to the wireless USB dongle Serial API when you connected the wireless USB dongle.  
+5. When the Configuration screen appears (**Figure TBD**), enter the COM port that was assigned to the wireless USB dongle Serial API when you connected the wireless USB dongle.  
 
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="300"> 
 
