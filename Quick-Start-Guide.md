@@ -6,7 +6,7 @@
  
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="400">      
    
-**Figure:** The on/off slide switch of the iCOMOX.
+   **Figure:** The on/off slide switch of the iCOMOX.
 
 # Installing the environment (first time only)
  If this is NOT the first installation, you may skip this section and go directly to the next section.
@@ -16,6 +16,7 @@ D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct ac
 2. Press the setup executable which is often found on the top-right side of the table (see Figure below). 
  
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="400">
+
    **Figure:** Setup executable FTDI D2XX driver in https://www.ftdichip.com/Drivers/D2XX.htm
 
 ## Serial Mux 
