@@ -1,5 +1,5 @@
 # Introduction
-The iCOMOX Eval Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of these elements:
+The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisition from the sensors and a basic signal processing analysis (in the time and frequency domains). The kit is composed of these elements:
 * One iCOMOX
 * One Wireless USB Dongle
 * One mounting kit
