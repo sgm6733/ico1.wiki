@@ -17,7 +17,7 @@ The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisi
 * The iCOMOX Monitor PC software provides a Graphical User Interface (GUI) for a PC to communicate with the iCOMOX. 
 
 ## Block Diagram
-![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram.jpg)
+![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram_jun19.jpg)
 
 # Next Steps
 * [Quick Start Guide](https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide)
