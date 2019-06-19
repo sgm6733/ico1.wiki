@@ -4,7 +4,8 @@
 3. Connect the iCOMOX to the PC via the USB cable supplied.
 4. Power on the iCOMOX using the slide switch on the side panel of the iCOMOX (**Figure TBD**). Watch the green LED blinking indicating the iCOMOX runs an internal health check. When that green LED changes from blinking to solid, that means the iCOMOX is ready. 
  
-   ![TBD](https://github.com/sgm6733/ico1/blob/master/images/TBD.png | width=100)  
+   <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="100">
+   ![TBD](https://github.com/sgm6733/ico1/blob/master/images/TBD.png)  
 **Figure:** The on/off slide switch of the iCOMOX.
 
 # Installing the environment (first time only)
