@@ -25,9 +25,9 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 2. Unzip the installer zip archive.
 3. Launch the Serial Mux Installer (setup.exe).
 4. Follow the Installation Wizard to install the Serial Mux. A shortcut will be added to your desktop. The Serial Mux requires the VC++ 2010 runtime library. If the system does not have this library installed, the installer will request permission to install it. You must allow the installer to install the runtime library for the Serial Mux to function properly.
-5. When the Configuration screen appears (Figure 4), enter the COM port that was assigned to the iCOMOX dongle Serial API when you connected the iCOMOX dongle.  
+5. When the Configuration screen appears (Figure below), enter the COM port that was assigned to the wireless USB dongle Serial API when you connected the wireless USB dongle.  
 
-**Figure TBD**: Configuring the COM port of the SerialMux.  
+**Figure**: Configuring the COM port of the SerialMux.  
 
 The API serial port will be the 4th one in the list of 4 devices installed when the FTDI driver was installed. For example, if serial ports COM3, COM4, COM5 and COM6 were installed, the API port would be the fourth one of these, COM6.
 
