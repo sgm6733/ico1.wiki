@@ -21,7 +21,7 @@ D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct ac
 
 ## Serial Mux 
 The Serial API Multiplexer (Serial Mux) is a windows service that allows for multiple iCOMOX concurrent connections to the PC. To install the SerialMux:
-1. Go to https://www.shiratech-solutions.com/products/iCOMOX / and download zip archive file named SerialMuxInstaller with the Serial Mux version appended.
+1. Go to https://www.shiratech-solutions.com/products/iCOMOX/ and download zip archive file named SerialMuxInstaller with the Serial Mux version appended.
 2. Unzip the installer zip archive.
 3. Launch the Serial Mux Installer (setup.exe).
 4. Follow the Installation Wizard to install the Serial Mux. A shortcut will be added to your desktop. The Serial Mux requires the VC++ 2010 runtime library. If the system does not have this library installed, the installer will request permission to install it. You must allow the installer to install the runtime library for the Serial Mux to function properly.
@@ -34,7 +34,7 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 The API serial port will be the 4th one in the list of 4 devices installed when the FTDI driver was installed. For example, if serial ports COM3, COM4, COM5 and COM6 were installed, the API port would be the fourth one of these, COM6.
 
 ## iCOMOX Monitor
-1. Go to https://www.shiratech-solutions.com/products/iCOMOX / and download zip archive file named iCOMOX_Monitor_Rev_XXXX.zip (XXXX is the monitor version).
+1. Go to https://www.shiratech-solutions.com/products/iCOMOX/ and download zip archive file named iCOMOX_Monitor_Rev_XXXX.zip (XXXX is the monitor version).
 2. Unzip the installer zip archive.
 3. Launch the iCOMOX Monitor Installer (setup.exe).
 
