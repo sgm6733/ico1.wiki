@@ -12,7 +12,7 @@ This procedure should be used when there is a new release of the FW of the iCOMO
     5. Select the appropriate COM from the serial port dropdown.
     6. Click the Browse button and select the hex file of the FW downloaded in the previous steps.
     7. Click Start.
-    8. If the autobaud fails when trying to send the second stage kernel, retry steps b-g.
+    8. If the autobaud fails when trying to send the second stage kernel, retry steps 1-8.
     9. Once the operation completes, press RESET again, without holding the BOOT button.
     10. The new FW should now be running.  
     
