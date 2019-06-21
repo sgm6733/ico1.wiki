@@ -5,6 +5,6 @@ The iCOMOX Monitor is a Python GUI. The architecture consists of these three ele
 
   <img src="https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_monitor_architecture_June21.jpg">  
                
-    &nbsp;  **Figure: Functional block diagram of the iCOMOX monitor**  
+   &nbsp; &nbsp;  **Figure: Functional block diagram of the iCOMOX monitor**  
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_monitor_architecture.jpg)
