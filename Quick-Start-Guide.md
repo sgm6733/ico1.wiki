@@ -1,6 +1,6 @@
 # Connecting the iCOMOX
 1. Open the iCOMOX Evaluation Kit. 
-2. Connect the wireless USB dongle into one of your PC USB ports. Note which USB port you are using. You should consider this for the iCOMOX monitor and for the Serial Mux installation (section: **Serail Mux** below).
+2. Connect the wireless USB dongle into one of your PC USB ports. Note which USB port you are using. You should consider this for the iCOMOX monitor and for the Serial Mux installation (Below section: **Serail Mux**).
 3. Connect the iCOMOX to the PC via the USB cable supplied.
 4. Power on the iCOMOX using the slide switch on the side panel of the iCOMOX (**Figure below**). Watch the green LED blinking indicating the iCOMOX runs an internal health check. When that green LED changes from blinking to solid, that means the iCOMOX is ready. 
  
