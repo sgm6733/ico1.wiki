@@ -6,7 +6,7 @@
  
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200">      
    
-   **Figure: The on/off slide switch of the iCOMOX.**
+   **Figure: The on/off slide switch of the iCOMOX**
 
 # Installing the environment (first time only)
  If this is NOT the first installation, you may skip this section and go directly to the next section.
@@ -29,7 +29,7 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200"> 
 
-   **Figure: Configuring the COM port of the SerialMux.**  
+   **Figure: Configuring the COM port of the SerialMux**  
 
 The API serial port will be the 4th one in the list of 4 devices installed when the FTDI driver was installed. For example, if serial ports COM3, COM4, COM5 and COM6 were installed, the API port would be the fourth one of these, COM6.
 
