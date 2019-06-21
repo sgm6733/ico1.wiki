@@ -52,8 +52,7 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
 
    **Figure: The iCOMOX Monitor communicating with the iCOMOX**  
  
-4. ```ruby   
-   `TBD` – SmartMesh communication indicator
+4. `TBD` – SmartMesh communication indicator
 5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axes of the plots are the frequency in Hz in logarithmic scale, and the vertical axes of the plots are the amplitude in dB.
 6. The axis selectors are used to select between the X-, Y- and Z-axis. 
 7. The temperature indicator indicates live temperature in <sup>o</sup>C.
