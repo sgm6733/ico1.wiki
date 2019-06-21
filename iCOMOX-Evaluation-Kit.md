@@ -20,7 +20,7 @@ The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisi
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram_jun21.png)
 
 # Next Steps
-* [Quick Start Guide](Quick-Start-Guide)
+* [Quick Start](Quick-Start)
 * [Updating firmware](Updating-Firmware)
 * [iCOMOX firmware source code details](iCOMOX-Firmware-Source-Code)
 * [iCOMOX Monitor source code details](iCOMOX-Monitor-Source-Code)
