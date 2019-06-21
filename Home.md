@@ -1,7 +1,7 @@
 # **iCOMOX: Intelligent Condition Monitoring Box**
 
 # Introduction
-iCOMOX is an open development platform for Condition Based Monitoring (CBM) of industrial equipment, assets and structures. This dual-purpose platform can be used by OEMs for prototyping CBM applications or as a ready-to-deploy solution for System Integrators (SIs) and service providers
+iCOMOX is an open development platform for Condition Based Monitoring (CBM) of industrial equipment, assets and structures. This dual-purpose platform can be used by OEMs for prototyping CBM applications or as a ready-to-deploy solution for System Integrators (SIs) and service providers.
 
 ### Product photo
 <img src="https://github.com/sgm6733/ico1/blob/master/images/3_no ADI.png" width="600" />
