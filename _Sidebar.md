@@ -9,7 +9,7 @@
   * [Battery replacement][battery]
 
 [home]: https://github.com/sgm6733/ico1/wiki
-[eval]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit
+[eval]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Evaluation-Kit
 [quick]: https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide
 [updating_firmware]: https://github.com/sgm6733/ico1/wiki/Updating-Firmware
 [firmware_code]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Firmware-Source-Code
