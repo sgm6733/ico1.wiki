@@ -3,8 +3,8 @@
 * [iCOMOX Evaluation Kit][eval]
   * [Quick Start][quick]
   * [Updating Firmware][updating_firmware]
-  * [iCOMOX Firmware source code][firmware_code]
-  * [iCOMOX Monitor source code][monitor_code]
+  * [iCOMOX Firmware Source Code][firmware_code]
+  * [iCOMOX Monitor Source Code][monitor_code]
   * [Mechanical Structure and Mounting][mechanical]
   * [Battery Replacement][battery]
 
