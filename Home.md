@@ -23,5 +23,5 @@ See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone
 
 
-# iCOMOX Eval Kit 
+# iCOMOX Evaluation Kit 
 Find information about the iCOMOX DA Eval Kit [here](https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit).
