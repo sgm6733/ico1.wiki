@@ -20,12 +20,12 @@ The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisi
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram_jun21.png)
 
 # Next Steps
-* [Quick Start Guide](https://github.com/sgm6733/ico1/wiki/Quick-Start-Guide)
-* [Updating firmware](https://github.com/sgm6733/ico1/wiki/Updating-Firmware)
-* [iCOMOX firmware source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Firmware-Source-Code)
-* [iCOMOX Monitor source code details](https://github.com/sgm6733/ico1/wiki/iCOMOX-Monitor-Source-Code)
-* [Mechanical structure and mounting](https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting)
-* [Battery replacement](https://github.com/sgm6733/ico1/wiki/Battery-replacement)
+* [Quick Start Guide](Quick-Start-Guide)
+* [Updating firmware](Updating-Firmware)
+* [iCOMOX firmware source code details](iCOMOX-Firmware-Source-Code)
+* [iCOMOX Monitor source code details](iCOMOX-Monitor-Source-Code)
+* [Mechanical structure and mounting](Mechanical-structure-and-mounting)
+* [Battery replacement](Battery-replacement)
 
 # Reference documentation
 * [BOM](https://github.com/sgm6733/ico1/blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
