@@ -19,4 +19,4 @@ This procedure should be used when there is a new release of the FW of the iCOMO
     
         <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200">
     
-        **Figure: The iCOMOX Flash Programmer**
+        **Figure: The iCOMOX flash programmer**
