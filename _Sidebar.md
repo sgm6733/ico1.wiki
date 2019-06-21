@@ -2,7 +2,7 @@
 * [iCOMOX][home]
 * [iCOMOX Evaluation Kit][eval]
   * [Quick Start][quick]
-  * [Updating firmware][updating_firmware]
+  * [Updating Firmware][updating_firmware]
   * [iCOMOX Firmware source code][firmware_code]
   * [iCOMOX Monitor source code][monitor_code]
   * [Mechanical structure and mounting][mechanical]
