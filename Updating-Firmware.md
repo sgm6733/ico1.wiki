@@ -7,7 +7,7 @@ This procedure should be used when there is a new release of the FW of the iCOMO
 4. Updating the FW
     1. Launch the iCOMOX Flash Programmer (**Figure below**).
     2. Connect the PC to the iCOMOX via USB cable.
-    3. Remove the cover of the iCOMOX (see [mechanical structure and mounting](https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting)).
+    3. Remove the cover of the iCOMOX (see [Mechanical structure and mounting](Mechanical-structure-and-mounting)).
     4. Hold down the BOOT button while pressing and releasing RESET button.
     5. Select the appropriate COM from the serial port dropdown.
     6. Click the Browse button and select the hex file of the FW downloaded in the previous steps.
@@ -17,6 +17,6 @@ This procedure should be used when there is a new release of the FW of the iCOMO
     10. The new FW should now be running.  
     
     
-        <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200">
+        <img src="../blob/master/images/TBD.png" width="200">
     
         **Figure: The iCOMOX flash programmer**
