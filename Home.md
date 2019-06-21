@@ -24,4 +24,4 @@ See [product brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff
 
 
 # iCOMOX Evaluation Kit 
-Find information about the iCOMOX DA Eval Kit [here](https://github.com/sgm6733/ico1/wiki/iCOMOX-Eval-Kit).
+Find information about the iCOMOX DA Eval Kit [here](iCOMOX-Eval-Kit).
