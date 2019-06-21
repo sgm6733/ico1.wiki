@@ -5,8 +5,8 @@
   * [Updating Firmware][updating_firmware]
   * [iCOMOX Firmware source code][firmware_code]
   * [iCOMOX Monitor source code][monitor_code]
-  * [Mechanical structure and mounting][mechanical]
-  * [Battery replacement][battery]
+  * [Mechanical Structure and Mounting][mechanical]
+  * [Battery Replacement][battery]
 
 [home]: https://github.com/sgm6733/ico1/wiki
 [eval]: https://github.com/sgm6733/ico1/wiki/iCOMOX-Evaluation-Kit
