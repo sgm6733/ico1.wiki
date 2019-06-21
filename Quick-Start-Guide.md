@@ -17,7 +17,7 @@ D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct ac
  
    <img src="https://github.com/sgm6733/ico1/blob/master/images/TBD.png" width="200">
 
-   **Figure: Setup executable FTDI D2XX driver in https://www.ftdichip.com/Drivers/D2XX.htm ** 
+   **Figure: Setup executable FTDI D2XX driver in** https://www.ftdichip.com/Drivers/D2XX.htm 
 
 ## Serial Mux 
 The Serial API Multiplexer (Serial Mux) is a windows service that allows for multiple iCOMOX concurrent connections to the PC. To install the SerialMux:
