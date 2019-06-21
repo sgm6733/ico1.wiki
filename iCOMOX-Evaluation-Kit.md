@@ -28,6 +28,7 @@ The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisi
 * [Battery replacement](Battery-replacement)
 
 # Reference documentation
+* <a href="../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx" target="_blank">BOM</a>  
 * [BOM](../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
 * [Schematics](../blob/master/board_design/Schematics-iCOMOX-Smart-Mash-REV2-13-05-2019-02.pdf)
 * [iCOMOX Product Brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf)
