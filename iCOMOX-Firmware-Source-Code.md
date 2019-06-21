@@ -1,9 +1,9 @@
 The iCOMOX Evaluation Kit firmware is a CrossCore Embedded Studio (CCES) 2.8.3 project, written using ADI drivers, with no operation system (bare metal).
 
 1. Download and unzip the iCOMOX_FW_source_Rev_XXXX.zip (where XXX is the revision number) from https://www.shiratech-solutions.com/products/iCOMOX/.
-2. Import the project in the CCES (File**->**Import->General->Existing Project into Workspace)
+2. Import the project in the CCES (**File->Import->General->Existing Project into Workspace**)
 3. The description of the files and the functionalities are listed in Table 1.
-4. After compilation, the hex files (either debug or release) can be uploaded to the ADuCM4050 either using the JTAG or using the flash programmer (section‎ [Updating Firmware]()).
+4. After compilation, the hex files (either debug or release) can be uploaded to the ADuCM4050 either using the JTAG or using the flash programmer (section‎ [Updating Firmware](Updating-Firmware)).
 
 Elements of the code of the FW:
 
