@@ -21,11 +21,11 @@ The iCOMOX Evaluation Kit (part number SRT-ICOMOX-KIT) demonstrates data acquisi
 
 # Next Steps
 * [Quick Start](Quick-Start)
-* [Updating firmware](Updating-Firmware)
-* [iCOMOX firmware source code details](iCOMOX-Firmware-Source-Code)
+* [Updating Firmware](Updating-Firmware)
+* [iCOMOX Firmware source code details](iCOMOX-Firmware-Source-Code)
 * [iCOMOX Monitor source code details](iCOMOX-Monitor-Source-Code)
-* [Mechanical structure and mounting](Mechanical-structure-and-mounting)
-* [Battery replacement](Battery-replacement)
+* [Mechanical Structure and Mounting](Mechanical-structure-and-mounting)
+* [Battery Replacement](Battery-replacement)
 
 # Reference documentation  
 * [BOM](../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
