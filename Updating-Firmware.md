@@ -5,7 +5,7 @@ This procedure should be used when there is a new release of the FW of the iCOMO
 2. Unzip the iCOMOX_FW_Rev_XXXX.zip to a specific location in your PC. 
 3. Unzip and install the iCOMOX_Flash_programmer. 
 4. Updating the FW
-    1. Launch the iCOMOX Flash Programmer (Figure 7).
+    1. Launch the iCOMOX Flash Programmer (**Figure**).
     2. Connect the PC to the iCOMOX via USB cable.
     3. Remove the cover of the iCOMOX (see [mechanical structure and mounting](https://github.com/sgm6733/ico1/wiki/Mechanical-structure-and-mounting)).
     4. Hold down the BOOT button while pressing and releasing RESET button.
