@@ -11,7 +11,7 @@ The iCOMOX is composed of the following parts:
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_mechanical_structure.jpg)
 
 
-The mounting Kit provides a flexible mounting solution of the iCOMOX to the monitored equipment. The Mounting Kit contains an adaptor (item 3) which is secured to the iCOMOX with two screws (item 4). This adaptor has two holes on its sides, which may fit to several motors such as three-phase or Size 63 Induction Motors. For other equipment, a second adaptor (item 1) is supplied with slots instead of holes for more flexibility. If the adaptor (item 3) fits you equipment, then the adaptor (item 1) is not necessary.
+The mounting Kit provides a flexible mounting solution of the iCOMOX to the monitored equipment. The Mounting Kit contains an adaptor (item 3) which is secured to the iCOMOX with two screws (item 4). This adaptor has two holes on its sides, which may fit to several motors such as three-phase or Size 63 Induction Motors. For other equipment, a second adaptor (item 1) is supplied with slots instead of holes for more flexibility. If the adaptor (item 3) fits you**r** equipment, then the adaptor (item 1) is not necessary.
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_mounting_kit.jpg)
 
