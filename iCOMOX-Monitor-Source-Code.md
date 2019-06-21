@@ -3,8 +3,8 @@ The iCOMOX Monitor is a Python GUI. The architecture consists of these three ele
 2. **Connectivity:** includes the code operating the UART communication and the SMIP communication.
 3. **Data:** includes the code for data management which saves raw data from the iCOMOX on the PC and retrieves older data for comparison and later analysis. It also includes the code for data processing in time domain and frequency domain.
 
-<img src="https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_monitor_architecture_June21.jpg">  
+<img src="https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_monitor_architecture_June21.jpg">    
 
-  **Figure: Functional block diagram of the iCOMOX monitor**  
+    **Figure: Functional block diagram of the iCOMOX monitor**  
 
 ![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_monitor_architecture.jpg)
