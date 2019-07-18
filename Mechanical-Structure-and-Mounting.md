@@ -1,5 +1,5 @@
 The iCOMOX is composed of the following parts:
-1. The indication LEDS
+1. The indication LEDs
 2. Case
 3. Cover of the SD and the on/off slide switch
 4. Gasket 
